@@ -1,0 +1,330 @@
+
+
+html{
+
+
+    background: black;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+   
+    
+
+}
+
+
+body{
+ 
+   
+    background: linear-gradient(to top,rgb(51, 51, 51), black);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+
+    border-left-style: outset;
+    border-right-style: outset;
+    border-width:4px;
+    border-color:silver;
+    width: 70%;
+
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: -8px;
+    margin-bottom: -24px;
+    
+
+
+}
+
+
+h1{
+
+    color: rgb(255, 255, 255);
+    background: rgb(21, 55, 61);
+    font-size: 40px;
+
+    border-style:outset;
+    border-width:4px;
+    border-color:silver;
+    width: 50%;
+
+
+
+    margin-right: auto;
+    margin-left: auto;
+    text-align: -webkit-center;
+    text-shadow: 0px 3px 5px white;
+    
+    
+
+   
+
+
+
+    font-family: Merienda;
+
+    
+
+    
+    
+
+}
+
+
+h3{
+    color:whitesmoke;
+    font-weight: bold:400;
+    font-style: underline;
+    font-family: Times Modern, Times New Roman, serif;
+    font-size: 1.5rem;
+    font-weight: 900;
+    line-height: 1.2;
+
+    position:relative;
+
+    text-align: -webkit-center;
+    text-shadow: 0px 2px 2px white;
+    text-decoration:underline;
+
+    
+}
+
+
+h2{
+    color:whitesmoke;
+    font-family: Merienda;
+    padding-left: 20%;
+    padding-right: 20%;
+    font-size: xx-large;
+
+}
+
+
+
+
+h4{
+    color:whitesmoke;
+    font-weight: bold:400;
+    font-family: Times Modern, Times New Roman, serif;
+    font-size: 1.5rem;
+    font-weight: 900;
+    line-height: 1.2;
+
+    position:relative;
+
+    text-align: -webkit-center;
+    text-shadow: 0px 2px 2px white;
+    
+
+    
+}
+
+
+
+#LinksBracket{
+    color:whitesmoke;
+    background: linear-gradient(rgb(21, 71, 80), rgb(0, 0, 0));
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+    border-style:outset;
+    border-width:4px;
+    border-color:silver;
+    width: 50%;
+
+    margin-right: auto;
+    margin-left: auto;
+
+    text-align: -webkit-center;
+
+    
+    position:sticky;
+
+    
+    
+    
+    
+}
+
+
+h5{
+    color:rgba(245, 245, 245, 0.664);
+    font-weight: bold:400;
+    font-style: underline;
+    font-family: Times Modern, Times New Roman, serif;
+    font-size: 1.5rem;
+    font-weight: 900;
+    line-height: 1.2;
+
+    margin-left: 12%;
+    
+    
+}
+
+
+#PublishLB{
+
+    margin-left: 10%;
+    margin-right: 72%;
+
+}
+
+.BorderOne{
+    
+    
+
+}
+
+
+#OPNOGAText{
+
+    padding-left: 15%;
+    padding-right: 15%;
+    text-indent: 50px;
+    
+}
+
+
+#Lethean{
+    
+}
+
+hr{
+    margin-left: 17%;
+    margin-right: 17%;
+}
+
+#PictureOne{
+    text-align: -webkit-center;
+    
+}
+
+#PictureTwo{
+    text-align: -webkit-center;
+    
+}
+
+
+#EventHorizonTitle{
+     color: rgb(255, 255, 255);
+    background: rgb(47, 15, 75);
+    font-size: 40px;
+
+    border-style:outset;
+    border-width:4px;
+    border-color:silver;
+    width: 50%;
+}
+
+#BloodMoonTitle{
+     color: rgb(255, 255, 255);
+    background: rgb(110, 5, 5);
+    font-size: 40px;
+
+    border-style:outset;
+    border-width:4px;
+    border-color:silver;
+    width: 50%;
+}
+
+
+#LetheanTitle{
+     color: rgb(255, 255, 255);
+    background: rgb(8, 24, 66);
+    font-size: 40px;
+
+    border-style:outset;
+    border-width:4px;
+    border-color:silver;
+    width: 50%;
+}
+
+#TheEternalReccuranceTitle{
+     color: rgb(255, 255, 255);
+    background: rgb(64, 170, 32);
+    font-size: 40px;
+
+    border-style:outset;
+    border-width:4px;
+    border-color:silver;
+    width: 50%;
+}
+
+#OFaFTitle{
+     color: rgb(255, 255, 255);
+    background: rgb(0, 145, 145);
+    font-size: 40px;
+
+    border-style:outset;
+    border-width:4px;
+    border-color:silver;
+    width: 50%;
+}
+
+#IBNTitle{
+     color: rgb(7, 0, 0);
+    background: rgb(0, 0, 0);
+    font-size: 40px;
+
+    border-style:outset;
+    border-width:4px;
+    border-color:silver;
+    width: 50%;
+}
+
+#EgoDeathTitle{
+     color: rgb(255, 255, 255);
+    background: rgb(139, 139, 139);
+    font-size: 40px;
+
+    border-style:outset;
+    border-width:4px;
+    border-color:silver;
+    width: 50%;
+}
+
+#OGATitle{
+     color: rgb(255, 255, 255);
+    background: rgb(0, 0, 0);
+    font-size: 40px;
+
+    border-style:outset;
+    border-width:4px;
+    border-color:silver;
+    width: 50%;
+}
+
+#OVAMTitle{
+
+    color: rgb(255, 255, 255);
+    background: linear-gradient(rgb(99, 18, 175), rgb(32, 1, 46));
+    font-size: 40px;
+
+    border-style:outset;
+    border-width:4px;
+    border-color:silver;
+    width: 60%;
+
+    font-size: 60px;
+    font-family: Merienda;
+}
+
+#TetraTitle{
+
+    color: rgb(255, 255, 255);
+    background: linear-gradient(rgb(13, 216, 13), rgb(0, 46, 0));
+    font-size: 40px;
+
+    border-style:outset;
+    border-width:4px;
+    border-color:silver;
+    width: 60%;
+
+    font-size: 60px;
+    font-family: Merienda;
+}
+
+a{
+    display: inline-block;
+}
